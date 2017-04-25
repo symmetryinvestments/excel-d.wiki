@@ -1,8 +1,8 @@
 Welcome to the excel-d wiki!
 
-`
+
 XLW C++ example:
- LPXLFOPER EXCEL_EXPORT xlStats(LPXLFOPER inTargetRange) {
+    LPXLFOPER EXCEL_EXPORT xlStats(LPXLFOPER inTargetRange) {
         EXCEL_BEGIN;
         XlfOper xlTargetRange(inTargetRange);
 
@@ -43,7 +43,7 @@ XLW C++ example:
 `
 
 in D:
-` import std.algorithm:map,sum;
+    import std.algorithm:map,sum;
     import std.range:front;
 
     @Register(ArgumentText("input range to calculate statistics for"),
